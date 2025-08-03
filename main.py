@@ -53,7 +53,7 @@ def executeChar(char: str):
         else:
             setCurrentNum(ord(keyPressed))
     
-    print(*bfArrayMve, *bfArrayPve)
+    # print(*bfArrayMve, *bfArrayPve)
 
 for char in code:
     executeChar(char)
